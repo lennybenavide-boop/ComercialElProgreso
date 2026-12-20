@@ -1,0 +1,6 @@
+C:\Users\lenny\OneDrive\Pictures\imagenes ingles i\programacion actividades\ComercialElProgreso\ComercialElProgreso\bin\Debug\ComercialElProgreso.exe
+C:\Users\lenny\OneDrive\Pictures\imagenes ingles i\programacion actividades\ComercialElProgreso\ComercialElProgreso\bin\Debug\ComercialElProgreso.pdb
+C:\Users\lenny\OneDrive\Pictures\imagenes ingles i\programacion actividades\ComercialElProgreso\ComercialElProgreso\obj\Debug\ComercialElProgreso.csproj.AssemblyReference.cache
+C:\Users\lenny\OneDrive\Pictures\imagenes ingles i\programacion actividades\ComercialElProgreso\ComercialElProgreso\obj\Debug\ComercialElProgreso.csproj.CoreCompileInputs.cache
+C:\Users\lenny\OneDrive\Pictures\imagenes ingles i\programacion actividades\ComercialElProgreso\ComercialElProgreso\obj\Debug\ComercialElProgreso.exe
+C:\Users\lenny\OneDrive\Pictures\imagenes ingles i\programacion actividades\ComercialElProgreso\ComercialElProgreso\obj\Debug\ComercialElProgreso.pdb
